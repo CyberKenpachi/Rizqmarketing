@@ -6,7 +6,7 @@ import Schema from '../components/Schema.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE, abs, getSettings, getServices, getPosts, slugOf } from '../lib/content';
-import { organizationNode, websiteNode, breadcrumbNode } from '../lib/schema';
+import { organizationNode, websiteNode, breadcrumbNode, webPageNode, parseCustomSchema, mergeGraph } from '../lib/schema';
 
 interface Props {
   title: string;
@@ -20,6 +20,7 @@ interface Props {
   next?: string;
   nodes?: Record<string, unknown>[];
   breadcrumbs?: { name: string; path: string }[];
+  customSchema?: string;
   current?: string;
   floatCta?: boolean;
   footerRight?: string;
@@ -37,6 +38,7 @@ const {
   next,
   nodes = [],
   breadcrumbs,
+  customSchema,
   current,
   floatCta = true,
   footerRight,
@@ -49,15 +51,36 @@ const showBlog = (await getPosts()).length > 0;
 const path = Astro.url.pathname.replace(/\.html$/, '').replace(/\/index$/, '/').replace(/(.)\/$/, '$1');
 const canonical = new URL(path, SITE + '/').toString();
 
-const graph = [
+// Give page-level nodes stable ids so the WebPage node (and any pasted schema) can reference them.
+const typeOf = (n: Record<string, unknown>) => n['@type'] as string | undefined;
+const pageNodes = nodes.map((n) =>
+  n['@id'] ? n : typeOf(n) === 'FAQPage' ? { '@id': `${canonical}#faq`, ...n } : n,
+);
+const crumbs = breadcrumbs ? [{ '@id': `${canonical}#breadcrumb`, ...breadcrumbNode(breadcrumbs) }] : [];
+const mainEntity = pageNodes.find((n) => typeOf(n) === 'Service' || typeOf(n) === 'Article');
+const faqPart = pageNodes.find((n) => typeOf(n) === 'FAQPage');
+
+const generated = [
   organizationNode(
     settings,
     services.map((s) => ({ title: s.data.title, slug: slugOf(s), serviceType: s.data.serviceType, summary: s.data.summary })),
   ),
   websiteNode(settings),
-  ...(breadcrumbs ? [breadcrumbNode(breadcrumbs)] : []),
-  ...nodes,
+  webPageNode({
+    url: canonical,
+    name: title,
+    description,
+    mainEntityId: mainEntity?.['@id'] as string | undefined,
+    hasPartId: faqPart?.['@id'] as string | undefined,
+    breadcrumbId: crumbs[0]?.['@id'],
+  }),
+  ...crumbs,
+  ...pageNodes,
 ];
+const graph = mergeGraph(
+  generated,
+  [...parseCustomSchema(settings.globalSchema, 'Site Settings'), ...parseCustomSchema(customSchema, path)],
+);
 
 const fontsHref =
   'https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:ital,wght@0,400;0,500;1,400&display=swap';

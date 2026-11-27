@@ -32,6 +32,14 @@ collections:
           - { label: Meta description, name: metaDescription, widget: text, hint: "Shown under the title in Google results. Aim for 150-160 characters." }
           - { label: Open Graph image, name: ogImage, widget: image, required: false, hint: "Image shown when the page is shared. Leave empty to use the default from Site Settings. 1200x630 works best." }
           - { label: Noindex (hide from search engines), name: noindex, widget: boolean, default: false, required: false }
+          - label: Custom schema (JSON-LD)
+            name: customSchema
+            widget: code
+            default_language: json
+            allow_language_selection: false
+            output_code_only: true
+            required: false
+            hint: "Optional. Paste JSON-LD from your SEO tool: a single object, an array, a {\"@graph\": [...]} object, or the whole <script> tag. It is merged into the schema the site already generates for this page. A node with the same @id or type overrides the generated one field by field; anything else is added. Validate at https://validator.schema.org before publishing."
       - label: About
         name: about
         file: src/content/pages/about.yml
@@ -52,6 +60,14 @@ collections:
           - { label: Meta description, name: metaDescription, widget: text, hint: "Aim for 150-160 characters." }
           - { label: Open Graph image, name: ogImage, widget: image, required: false }
           - { label: Noindex (hide from search engines), name: noindex, widget: boolean, default: false, required: false }
+          - label: Custom schema (JSON-LD)
+            name: customSchema
+            widget: code
+            default_language: json
+            allow_language_selection: false
+            output_code_only: true
+            required: false
+            hint: "Optional. Paste JSON-LD from your SEO tool: a single object, an array, a {\"@graph\": [...]} object, or the whole <script> tag. It is merged into the schema the site already generates for this page. A node with the same @id or type overrides the generated one field by field; anything else is added. Validate at https://validator.schema.org before publishing."
           - label: FAQ
             name: faq
             widget: list
@@ -173,6 +189,14 @@ collections:
           - { label: Headline (H2), name: heading, widget: string }
           - { label: Text, name: text, widget: text }
           - { label: Button label, name: ctaLabel, widget: string, required: false, default: "Get a quote" }
+      - label: Custom schema (JSON-LD)
+        name: customSchema
+        widget: code
+        default_language: json
+        allow_language_selection: false
+        output_code_only: true
+        required: false
+        hint: "Optional. Paste JSON-LD from your SEO tool: a single object, an array, a {\"@graph\": [...]} object, or the whole <script> tag. It is merged into the schema the site already generates for this page. A node with the same @id or type overrides the generated one field by field; anything else is added. Validate at https://validator.schema.org before publishing."
 
   # ----------------------------------------------------------- Blog posts
   - name: blog
@@ -215,6 +239,14 @@ collections:
           - { label: Question, name: question, widget: string }
           - { label: Answer, name: answer, widget: text, hint: "Plain text. Links: [link text](/contact)" }
       - { label: Draft (do not publish), name: draft, widget: boolean, default: false, required: false }
+      - label: Custom schema (JSON-LD)
+        name: customSchema
+        widget: code
+        default_language: json
+        allow_language_selection: false
+        output_code_only: true
+        required: false
+        hint: "Optional. Paste JSON-LD from your SEO tool: a single object, an array, a {\"@graph\": [...]} object, or the whole <script> tag. It is merged into the schema the site already generates for this page. A node with the same @id or type overrides the generated one field by field; anything else is added. Validate at https://validator.schema.org before publishing."
 
   # ------------------------------------------------------ Blog categories
   - name: categories
@@ -267,3 +299,12 @@ collections:
             fields:
               - { label: Label, name: label, widget: string }
               - { label: URL, name: url, widget: string }
+          - { label: Areas of expertise (knowsAbout), name: knowsAbout, widget: list, required: false, field: { label: Topic, name: topic, widget: string }, hint: "Topics the business is known for. Shown to search engines as Organization.knowsAbout." }
+          - label: Global schema (JSON-LD)
+            name: globalSchema
+            widget: code
+            default_language: json
+            allow_language_selection: false
+            output_code_only: true
+            required: false
+            hint: "Optional. JSON-LD merged into EVERY page, for site-wide additions to the Organization or WebSite nodes (for example extra contactPoint entries, founder, awards). Use the per-page field for page-specific schema. Validate at https://validator.schema.org before publishing."

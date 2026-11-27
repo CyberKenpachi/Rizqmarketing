@@ -8,7 +8,7 @@ const page = await getPage('home');
 const services = await getServices();
 ---
 
-<Base title={page.metaTitle} description={page.metaDescription} ogImage={page.ogImage} noindex={page.noindex} current="home">
+<Base title={page.metaTitle} description={page.metaDescription} ogImage={page.ogImage} noindex={page.noindex} customSchema={page.customSchema} current="home">
   <section class="hero">
     <div>
       <div class="eyebrow">Performance marketing, engineered</div>

@@ -14,12 +14,20 @@ const { service } = Astro.props;
 const d = service.data;
 const slug = slugOf(service);
 const nodes = [
-  serviceNode({ title: d.title, slug, serviceType: d.serviceType, summary: d.summary, description: d.summary }),
+  serviceNode({
+    title: d.title,
+    slug,
+    serviceType: d.serviceType,
+    summary: d.summary,
+    description: d.summary,
+    offers: d.breakdown.cards.map((c) => ({ title: c.title, text: c.text })),
+  }),
   ...(d.faq.length ? [faqNode(d.faq)] : []),
 ];
 ---
 
 <Base
+  customSchema={d.customSchema}
   title={d.metaTitle}
   description={d.metaDescription}
   ogImage={d.ogImage}

@@ -53,6 +53,23 @@ The **Blog** link in the site header and footer appears automatically once at le
 - **Noindex** hides a page from Google and removes it from the sitemap. Use it sparingly.
 - **Site Settings** controls the business name, logos, default share image, social links and the contact details used in structured data (schema).
 
+## Add schema (structured data)
+
+Every page already ships JSON-LD automatically: Organization and WebSite on every page; a WebPage node; BreadcrumbList on everything but the home page; Service (with an offer catalog built from the four breakdown cards) and FAQPage on service pages; Article on blog posts. You only need to add schema for things the site cannot derive on its own.
+
+**Site-wide:** Site Settings has two fields.
+- **Areas of expertise (knowsAbout)**: a plain list of topics, written into `Organization.knowsAbout`.
+- **Global schema (JSON-LD)**: raw JSON-LD merged into every page. Use it for Organization or WebSite extras (another contactPoint, founder, awards, sameAs).
+
+**Per page:** Pages, Services and Blog Posts each have a **Custom schema (JSON-LD)** field at the bottom of the entry.
+
+How to use it:
+1. Paste JSON-LD in any of these shapes: a single object, an array of objects, a `{"@graph": [...]}` object, or the whole `<script type="application/ld+json">...</script>` tag. The script tags are stripped for you.
+2. Nodes merge into the generated graph by `@id`. If you paste a node whose `@id` (or, failing that, type: Organization, WebSite, WebPage, BreadcrumbList, FAQPage, Service, Article) matches a generated node, your fields are added to it and override any that clash. Anything else is appended as a new node. So to add `award` to the Organization, paste only `{"@type": "Organization", "@id": "https://rizqmarketing.com/#organization", "award": "..."}`, not a whole copy.
+3. Generated `@id`s you can reference: `https://rizqmarketing.com/#organization`, `https://rizqmarketing.com/#website`, `<page URL>#webpage`, `<page URL>#breadcrumb`, `<page URL>#faq`, `https://rizqmarketing.com/services/<slug>#service`, `https://rizqmarketing.com/blog/<slug>#article`.
+4. Validate first at <https://validator.schema.org>. If the JSON is malformed, the site still builds but the pasted block is skipped, and a warning appears in the Netlify deploy log.
+5. Check the result after deploy with Google's Rich Results Test (<https://search.google.com/test/rich-results>) on the live URL.
+
 ## Add a redirect
 
 Redirects are needed whenever a URL changes (for example, after changing a slug) so old links and Google rankings carry over.

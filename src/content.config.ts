@@ -17,6 +17,7 @@ const pages = defineCollection({
     ogImage: str,
     noindex: z.boolean().default(false),
     faq: z.array(faqItem).default([]),
+    customSchema: str,
   }),
 });
 
@@ -42,6 +43,8 @@ const settings = defineCollection({
     areaServed: str,
     languages: z.array(z.string()).default([]),
     socialLinks: z.array(z.object({ label: z.string(), url: z.string() })).default([]),
+    knowsAbout: z.array(z.string()).default([]),
+    globalSchema: str,
   }),
 });
 
@@ -99,6 +102,7 @@ const services = defineCollection({
     faqHeading: str,
     faq: z.array(faqItem).default([]),
     closing: z.object({ heading: z.string(), text: z.string(), ctaLabel: str }),
+    customSchema: str,
   }),
 });
 
@@ -117,6 +121,7 @@ const blog = defineCollection({
     tags: z.array(z.string()).default([]),
     faq: z.array(faqItem).default([]),
     draft: z.boolean().default(false),
+    customSchema: str,
   }),
 });
 
