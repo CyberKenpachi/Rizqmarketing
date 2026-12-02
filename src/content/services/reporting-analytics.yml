@@ -1,64 +1,277 @@
+title: Reporting & analytics
 slug: reporting-analytics
-title: "Reporting & analytics"
 order: 4
-icon: "◆"
-serviceType: "Marketing analytics and reporting"
-cardSummary: "Clear, client ready performance reporting so you always know what's working and where budget is going."
-summary: "We give you clear, straightforward reporting so you always know what is working and where your budget is going."
+icon: ◆
+serviceType: Marketing analytics and reporting
+cardSummary: Clear, client ready performance reporting so you always know what's
+  working and where budget is going.
+summary: We give you clear, straightforward reporting so you always know what is
+  working and where your budget is going.
 outcomes:
-  - "Regular performance updates in plain language"
-  - "Full visibility into spend and results"
-  - "Insights you can use to make bigger business decisions"
-quoteLabel: "Get a quote for reporting"
-metaTitle: "Marketing Reporting & Analytics Services | Rizq Marketing"
-metaDescription: "Make smarter marketing decisions with clear reporting and analytics. Track campaign performance, ad spend, leads, and marketing results."
+  - Regular performance updates in plain language
+  - Full visibility into spend and results
+  - Insights you can use to make bigger business decisions
+quoteLabel: Get a quote for reporting
+metaTitle: Marketing Reporting & Analytics Services | Rizq Marketing
+metaDescription: Make smarter marketing decisions with clear reporting and
+  analytics. Track campaign performance, ad spend, leads, and marketing results.
 noindex: false
 hero:
-  eyebrow: "Reporting & analytics"
-  headline: "Know Exactly What Your Marketing Is Producing."
-  subhead: "Understand where your marketing budget goes and what it delivers. Rizq Marketing provides clear performance reporting and analytics to help businesses measure results and make informed marketing decisions."
-  image: "/images/uploads/placeholder.svg"
-  imageAlt: "Illustration representing analytics"
-  ctaLabel: "Get a Quote"
+  eyebrow: Reporting & analytics
+  headline: Know Exactly What Your Marketing Is Producing.
+  subhead: Understand where your marketing budget goes and what it delivers. Rizq
+    Marketing provides clear performance reporting and analytics to help
+    businesses measure results and make informed marketing decisions.
+  image: /images/uploads/placeholder.svg
+  imageAlt: Illustration representing analytics
+  ctaLabel: Get a Quote
 why:
-  heading: "Why Reporting and Analytics?"
-  paragraph: "Marketing data should help you make better decisions, not leave you guessing. We turn campaign performance into clear insights you can use."
-  image: "/images/uploads/placeholder.svg"
-  imageAlt: "Illustration representing clear reporting"
+  heading: Why Reporting and Analytics?
+  paragraph: Marketing data should help you make better decisions, not leave you
+    guessing. We turn campaign performance into clear insights you can use.
+  image: /images/uploads/placeholder.svg
+  imageAlt: Illustration representing clear reporting
   benefits:
-    - { icon: "◆", label: "Easy-to-Understand Reports – See your marketing results without complicated data." }
-    - { icon: "◈", label: "Budget Transparency – Understand how your advertising spend is performing." }
-    - { icon: "◎", label: "Smarter Decisions – Identify opportunities and areas that need improvement." }
+    - icon: ◆
+      label: Easy-to-Understand Reports – See your marketing results without
+        complicated data.
+    - icon: ◈
+      label: Budget Transparency – Understand how your advertising spend is
+        performing.
+    - icon: ◎
+      label: Smarter Decisions – Identify opportunities and areas that need
+        improvement.
 breakdown:
-  heading: "What Reporting Includes"
-  subhead: "Get a clearer picture of your marketing performance with essential tracking and analysis."
+  heading: What Reporting Includes
+  subhead: Get a clearer picture of your marketing performance with essential
+    tracking and analysis.
   cards:
-    - { icon: "◆", title: "Performance Reports", text: "Review campaign results, traffic, leads, and engagement." }
-    - { icon: "◈", title: "Spend Tracking", text: "Monitor advertising costs and understand where your budget goes." }
-    - { icon: "◎", title: "Goal Tracking", text: "Measure performance against your business and marketing objectives." }
-    - { icon: "◐", title: "Recommendations", text: "Use data-backed insights to guide your next marketing decisions." }
+    - icon: ◆
+      title: Performance Reports
+      text: Review campaign results, traffic, leads, and engagement.
+    - icon: ◈
+      title: Spend Tracking
+      text: Monitor advertising costs and understand where your budget goes.
+    - icon: ◎
+      title: Goal Tracking
+      text: Measure performance against your business and marketing objectives.
+    - icon: ◐
+      title: Recommendations
+      text: Use data-backed insights to guide your next marketing decisions.
 results:
-  heading: "Decisions Backed by Data"
-  paragraph: "Know what is working, what needs attention, and where to focus next. Our reporting helps you evaluate performance and make better use of your marketing budget."
-  image: "/images/uploads/placeholder.svg"
-  imageAlt: "Illustration representing data-backed decisions"
-  ctaLabel: "Get a Quote"
+  heading: Decisions Backed by Data
+  paragraph: Know what is working, what needs attention, and where to focus next.
+    Our reporting helps you evaluate performance and make better use of your
+    marketing budget.
+  image: /images/uploads/placeholder.svg
+  imageAlt: Illustration representing data-backed decisions
+  ctaLabel: Get a Quote
 process:
-  heading: "How It Works"
+  heading: How It Works
   subhead: ""
   steps:
-    - { title: "Set Goals", text: "Define the metrics and outcomes that matter to your business." }
-    - { title: "Track", text: "Monitor campaign activity, marketing spend, and performance data." }
-    - { title: "Report", text: "Receive clear updates and actionable recommendations." }
-faqHeading: "Common Questions About Reporting"
+    - title: Set Goals
+      text: Define the metrics and outcomes that matter to your business.
+    - title: Track
+      text: Monitor campaign activity, marketing spend, and performance data.
+    - title: Report
+      text: Receive clear updates and actionable recommendations.
+faqHeading: Common Questions About Reporting
 faq:
-  - question: "How often will I receive reports?"
-    answer: "Reporting frequency is established during onboarding based on your marketing needs and campaign goals."
-  - question: "What marketing metrics can you track?"
-    answer: "Depending on your campaigns and tracking setup, reports may include website traffic, clicks, leads, conversions, advertising spend, and campaign performance."
-  - question: "How do I get a quote?"
-    answer: "Complete our [contact form](/contact), and our team typically responds within one business day."
+  - question: How often will I receive reports?
+    answer: Reporting frequency is established during onboarding based on your
+      marketing needs and campaign goals.
+  - question: What marketing metrics can you track?
+    answer: Depending on your campaigns and tracking setup, reports may include
+      website traffic, clicks, leads, conversions, advertising spend, and
+      campaign performance.
+  - question: How do I get a quote?
+    answer: Complete our [contact form](/contact), and our team typically responds
+      within one business day.
 closing:
-  heading: "Make Better Decisions With Better Data."
-  text: "Get a clearer understanding of your marketing performance with reporting and analytics from Rizq Marketing."
-  ctaLabel: "Get a Quote"
+  heading: Make Better Decisions With Better Data.
+  text: Get a clearer understanding of your marketing performance with reporting
+    and analytics from Rizq Marketing.
+  ctaLabel: Get a Quote
+customSchema: >-
+  <script type="application/ld+json">
+
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://rizqmarketing.com/#website",
+        "url": "https://rizqmarketing.com/",
+        "name": "Rizq Marketing",
+        "publisher": {
+          "@id": "https://rizqmarketing.com/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://rizqmarketing.com/#organization",
+        "name": "Rizq Marketing",
+        "url": "https://rizqmarketing.com/",
+        "email": "info@rizqmarketing.com",
+        "description": "Rizq Marketing is a performance marketing agency providing Google Ads management, Meta advertising, SEO, marketing reporting, analytics, and digital marketing consultations.",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "info@rizqmarketing.com",
+          "contactType": "business inquiries",
+          "url": "https://rizqmarketing.com/contact"
+        },
+        "knowsAbout": [
+          "Digital marketing reporting",
+          "Marketing analytics",
+          "Advertising spend tracking",
+          "Campaign performance measurement",
+          "Marketing goal tracking",
+          "Google Ads reporting",
+          "Meta advertising reporting",
+          "Data-driven marketing decisions",
+          "Marketing performance optimization"
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://rizqmarketing.com/services/reporting-analytics#webpage",
+        "url": "https://rizqmarketing.com/services/reporting-analytics",
+        "name": "Marketing Reporting and Analytics Services | Rizq Marketing",
+        "description": "Rizq Marketing provides marketing reporting and analytics services that help businesses understand campaign performance, track advertising spend, measure business goals, and make informed marketing decisions using clear reports and actionable recommendations.",
+        "isPartOf": {
+          "@id": "https://rizqmarketing.com/#website"
+        },
+        "about": {
+          "@id": "https://rizqmarketing.com/#organization"
+        },
+        "mainEntity": {
+          "@id": "https://rizqmarketing.com/services/reporting-analytics#service"
+        },
+        "hasPart": {
+          "@id": "https://rizqmarketing.com/services/reporting-analytics#faq"
+        },
+        "breadcrumb": {
+          "@id": "https://rizqmarketing.com/services/reporting-analytics#breadcrumb"
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://rizqmarketing.com/services/reporting-analytics#service",
+        "name": "Marketing Reporting and Analytics",
+        "serviceType": "Digital marketing reporting and performance analytics",
+        "description": "Rizq Marketing provides clear, client-ready marketing reports and analytics to help businesses understand what their campaigns are producing and where their advertising budgets are going. The service covers performance reports, advertising spend tracking, goal tracking, data analysis, and actionable recommendations to support informed marketing decisions.",
+        "provider": {
+          "@id": "https://rizqmarketing.com/#organization"
+        },
+        "url": "https://rizqmarketing.com/services/reporting-analytics",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Marketing Reporting and Analytics Services",
+          "itemListElement": [
+            {
+              "@type": "OfferCatalog",
+              "name": "Performance Reports",
+              "itemListElement": [
+                {
+                  "@type": "Service",
+                  "name": "Marketing Performance Reporting",
+                  "serviceType": "Digital marketing performance reporting",
+                  "description": "Regular marketing performance updates that help businesses understand campaign results and evaluate progress toward their marketing goals."
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Advertising Spend Tracking",
+              "itemListElement": [
+                {
+                  "@type": "Service",
+                  "name": "Marketing Budget and Spend Tracking",
+                  "serviceType": "Advertising budget monitoring",
+                  "description": "Tracking advertising expenditure to provide businesses with a clear view of where their marketing budgets are being allocated."
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Goal Tracking",
+              "itemListElement": [
+                {
+                  "@type": "Service",
+                  "name": "Marketing Goal Tracking",
+                  "serviceType": "Marketing performance measurement",
+                  "description": "Monitoring campaign performance against agreed business and marketing objectives to help measure progress and identify opportunities."
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Data-Driven Recommendations",
+              "itemListElement": [
+                {
+                  "@type": "Service",
+                  "name": "Marketing Performance Recommendations",
+                  "serviceType": "Data-driven marketing analysis and recommendations",
+                  "description": "Analyzing marketing performance data to identify opportunities and recommend practical next steps for improving campaign results."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://rizqmarketing.com/services/reporting-analytics#faq",
+        "url": "https://rizqmarketing.com/services/reporting-analytics",
+        "name": "Marketing Reporting and Analytics Frequently Asked Questions",
+        "isPartOf": {
+          "@id": "https://rizqmarketing.com/services/reporting-analytics#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How often will I receive reports?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Reporting cadence is set during onboarding."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I get a quote?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the form on our Contact page and we typically reply within one business day."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://rizqmarketing.com/services/reporting-analytics#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://rizqmarketing.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://rizqmarketing.com/services"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Reporting & Analytics",
+            "item": "https://rizqmarketing.com/services/reporting-analytics"
+          }
+        ]
+      }
+    ]
+  }
+
+  </script>
