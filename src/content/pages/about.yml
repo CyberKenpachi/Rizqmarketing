@@ -1,3 +1,118 @@
-metaTitle: "About Rizq Marketing | Performance Marketing Agency"
-metaDescription: "See how Rizq Marketing helps businesses grow with smarter SEO, Google Ads, Meta Ads and performance marketing built around real goals and measurable results."
+metaTitle: About Rizq Marketing | Performance Marketing Agency
+metaDescription: See how Rizq Marketing helps businesses grow with smarter SEO,
+  Google Ads, Meta Ads and performance marketing built around real goals and
+  measurable results.
 noindex: false
+customSchema: >-
+  <script type="application/ld+json">
+
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://rizqmarketing.com/#website",
+        "url": "https://rizqmarketing.com/",
+        "name": "Rizq Marketing",
+        "publisher": {
+          "@id": "https://rizqmarketing.com/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://rizqmarketing.com/#organization",
+        "name": "Rizq Marketing",
+        "url": "https://rizqmarketing.com/",
+        "email": "info@rizqmarketing.com",
+        "description": "Rizq Marketing is a performance marketing agency built around measurable results, transparent reporting, and accountable campaign management. The agency works with growing businesses and established companies, providing digital marketing support across Google, Meta, LinkedIn, and SEO.",
+        "knowsAbout": [
+          "Performance marketing",
+          "Google Ads",
+          "Meta advertising",
+          "LinkedIn advertising",
+          "Search engine optimization",
+          "Digital marketing strategy",
+          "Marketing analytics",
+          "Campaign reporting",
+          "Bilingual campaign development"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "info@rizqmarketing.com",
+          "contactType": "business inquiries",
+          "url": "https://rizqmarketing.com/contact"
+        }
+      },
+      {
+        "@type": "AboutPage",
+        "@id": "https://rizqmarketing.com/about#webpage",
+        "url": "https://rizqmarketing.com/about",
+        "name": "About Rizq Marketing | Performance Marketing Agency",
+        "description": "Learn about Rizq Marketing, a performance marketing agency focused on measurable results, transparent reporting, accountability, and building strong partnerships with growing businesses.",
+        "isPartOf": {
+          "@id": "https://rizqmarketing.com/#website"
+        },
+        "about": {
+          "@id": "https://rizqmarketing.com/#organization"
+        },
+        "mainEntity": {
+          "@id": "https://rizqmarketing.com/#organization"
+        },
+        "breadcrumb": {
+          "@id": "https://rizqmarketing.com/about#breadcrumb"
+        },
+        "hasPart": [
+          {
+            "@type": "WebPageElement",
+            "@id": "https://rizqmarketing.com/about#our-story",
+            "name": "Our Story",
+            "description": "Rizq Marketing was established to give growing businesses marketing campaigns tailored to their needs, supported by clear reporting and measurable results."
+          },
+          {
+            "@type": "WebPageElement",
+            "@id": "https://rizqmarketing.com/about#transparency",
+            "name": "Transparency",
+            "description": "Clients can understand where their marketing budget goes and what it produces."
+          },
+          {
+            "@type": "WebPageElement",
+            "@id": "https://rizqmarketing.com/about#accountability",
+            "name": "Accountability",
+            "description": "Marketing performance is measured using results that matter to the client's business."
+          },
+          {
+            "@type": "WebPageElement",
+            "@id": "https://rizqmarketing.com/about#partnership",
+            "name": "Partnership",
+            "description": "Rizq Marketing works as an extension of each client's team."
+          },
+          {
+            "@type": "WebPageElement",
+            "@id": "https://rizqmarketing.com/about#focus",
+            "name": "Focus",
+            "description": "The agency prioritizes doing selected marketing activities well rather than attempting to do everything at once."
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://rizqmarketing.com/about#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://rizqmarketing.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About",
+            "item": "https://rizqmarketing.com/about"
+          }
+        ]
+      }
+    ]
+  }
+
+  </script>
