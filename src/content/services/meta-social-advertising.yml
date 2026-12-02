@@ -1,64 +1,287 @@
+title: Meta & social advertising
 slug: meta-social-advertising
-title: "Meta & social advertising"
 order: 2
-icon: "◎"
-serviceType: "Social media advertising"
-cardSummary: "Campaigns across Facebook and Instagram built to drive lead volume at a lower cost."
-summary: "We plan and run advertising across Facebook and Instagram, built to reach the right audience wherever they spend their time."
+icon: ◎
+serviceType: Social media advertising
+cardSummary: Campaigns across Facebook and Instagram built to drive lead volume
+  at a lower cost.
+summary: We plan and run advertising across Facebook and Instagram, built to
+  reach the right audience wherever they spend their time.
 outcomes:
-  - "Consistent lead volume across social platforms"
-  - "Campaigns built for English and Spanish speaking audiences"
-  - "Creative made to stop the scroll and drive action"
-quoteLabel: "Get a quote for social advertising"
-metaTitle: "Meta Ads Management Services | Facebook & Instagram"
-metaDescription: "Generate more leads with expert Meta Ads management. Rizq Marketing creates and optimizes Facebook and Instagram campaigns for business growth."
+  - Consistent lead volume across social platforms
+  - Campaigns built for English and Spanish speaking audiences
+  - Creative made to stop the scroll and drive action
+quoteLabel: Get a quote for social advertising
+metaTitle: Meta Ads Management Services | Facebook & Instagram
+metaDescription: Generate more leads with expert Meta Ads management. Rizq
+  Marketing creates and optimizes Facebook and Instagram campaigns for business
+  growth.
 noindex: false
 hero:
-  eyebrow: "Meta & social advertising"
-  headline: "Social Advertising That Reaches the Right Audience."
-  subhead: "Reach potential customers where they spend their time. Rizq Marketing manages Facebook and Instagram advertising campaigns designed to increase brand awareness, attract qualified leads, and support business growth."
-  image: "/images/uploads/placeholder.svg"
-  imageAlt: "Illustration representing social advertising"
-  ctaLabel: "Get a Quote"
+  eyebrow: Meta & social advertising
+  headline: Social Advertising That Reaches the Right Audience.
+  subhead: Reach potential customers where they spend their time. Rizq Marketing
+    manages Facebook and Instagram advertising campaigns designed to increase
+    brand awareness, attract qualified leads, and support business growth.
+  image: /images/uploads/placeholder.svg
+  imageAlt: Illustration representing social advertising
+  ctaLabel: Get a Quote
 why:
-  heading: "Why Meta and Social Advertising?"
-  paragraph: "Facebook and Instagram advertising helps your business connect with the right audience through targeted campaigns and engaging creative."
-  image: "/images/uploads/placeholder.svg"
-  imageAlt: "Illustration representing audience reach"
+  heading: Why Meta and Social Advertising?
+  paragraph: Facebook and Instagram advertising helps your business connect with
+    the right audience through targeted campaigns and engaging creative.
+  image: /images/uploads/placeholder.svg
+  imageAlt: Illustration representing audience reach
   benefits:
-    - { icon: "◎", label: "Reach the Right Audience – Target customers based on location, interests, and demographics." }
-    - { icon: "◈", label: "English and Spanish Campaigns – Connect with audiences through bilingual advertising." }
-    - { icon: "◆", label: "Generate More Leads – Focus campaigns on meaningful inquiries and conversions." }
+    - icon: ◎
+      label: Reach the Right Audience – Target customers based on location, interests,
+        and demographics.
+    - icon: ◈
+      label: English and Spanish Campaigns – Connect with audiences through bilingual
+        advertising.
+    - icon: ◆
+      label: Generate More Leads – Focus campaigns on meaningful inquiries and
+        conversions.
 breakdown:
-  heading: "What Meta Advertising Includes"
-  subhead: "We handle the essential parts of your Facebook and Instagram campaigns, from planning to ongoing optimization."
+  heading: What Meta Advertising Includes
+  subhead: We handle the essential parts of your Facebook and Instagram campaigns,
+    from planning to ongoing optimization.
   cards:
-    - { icon: "◎", title: "Audience Strategy", text: "Identify and target audiences most likely to become customers." }
-    - { icon: "◈", title: "Creative Direction", text: "Develop ad messaging and creative that capture attention and encourage action." }
-    - { icon: "◐", title: "Campaign Management", text: "Manage campaign setup, budgets, placements, and performance." }
-    - { icon: "◆", title: "Testing and Optimization", text: "Improve targeting, ads, and campaign results through ongoing testing." }
+    - icon: ◎
+      title: Audience Strategy
+      text: Identify and target audiences most likely to become customers.
+    - icon: ◈
+      title: Creative Direction
+      text: Develop ad messaging and creative that capture attention and encourage
+        action.
+    - icon: ◐
+      title: Campaign Management
+      text: Manage campaign setup, budgets, placements, and performance.
+    - icon: ◆
+      title: Testing and Optimization
+      text: Improve targeting, ads, and campaign results through ongoing testing.
 results:
-  heading: "Lead Volume You Can See"
-  paragraph: "Know how your campaigns are performing. We track important metrics, including reach, clicks, leads, and cost per lead, so you can understand where your advertising budget goes."
-  image: "/images/uploads/placeholder.svg"
-  imageAlt: "Illustration representing campaign results"
-  ctaLabel: "Get a Quote"
+  heading: Lead Volume You Can See
+  paragraph: Know how your campaigns are performing. We track important metrics,
+    including reach, clicks, leads, and cost per lead, so you can understand
+    where your advertising budget goes.
+  image: /images/uploads/placeholder.svg
+  imageAlt: Illustration representing campaign results
+  ctaLabel: Get a Quote
 process:
-  heading: "How It Works"
+  heading: How It Works
   subhead: ""
   steps:
-    - { title: "Plan", text: "We identify your goals, audience, and campaign strategy." }
-    - { title: "Launch", text: "We build and launch your Facebook and Instagram campaigns." }
-    - { title: "Improve", text: "We monitor performance and make adjustments to improve results." }
-faqHeading: "Frequently Asked Questions"
+    - title: Plan
+      text: We identify your goals, audience, and campaign strategy.
+    - title: Launch
+      text: We build and launch your Facebook and Instagram campaigns.
+    - title: Improve
+      text: We monitor performance and make adjustments to improve results.
+faqHeading: Frequently Asked Questions
 faq:
-  - question: "Which platforms do you advertise on?"
-    answer: "We manage paid advertising campaigns on Facebook and Instagram through Meta."
-  - question: "Can you run bilingual campaigns?"
-    answer: "Yes. We can create campaigns in English and Spanish to reach your preferred audiences."
-  - question: "How do I get a quote?"
-    answer: "Complete our [contact form](/contact), and our team typically responds within one business day."
+  - question: Which platforms do you advertise on?
+    answer: We manage paid advertising campaigns on Facebook and Instagram through
+      Meta.
+  - question: Can you run bilingual campaigns?
+    answer: Yes. We can create campaigns in English and Spanish to reach your
+      preferred audiences.
+  - question: How do I get a quote?
+    answer: Complete our [contact form](/contact), and our team typically responds
+      within one business day.
 closing:
-  heading: "Ready to Reach More Customers?"
-  text: "Put your business in front of the right audience with strategic Meta Ads management."
-  ctaLabel: "Get a Quote"
+  heading: Ready to Reach More Customers?
+  text: Put your business in front of the right audience with strategic Meta Ads
+    management.
+  ctaLabel: Get a Quote
+customSchema: >-
+  <script type="application/ld+json">
+
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://rizqmarketing.com/#website",
+        "url": "https://rizqmarketing.com/",
+        "name": "Rizq Marketing",
+        "publisher": {
+          "@id": "https://rizqmarketing.com/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://rizqmarketing.com/#organization",
+        "name": "Rizq Marketing",
+        "url": "https://rizqmarketing.com/",
+        "email": "info@rizqmarketing.com",
+        "description": "Rizq Marketing is a performance marketing agency providing Google Ads management, Meta and social advertising, SEO, reporting and analytics, and digital marketing consultations.",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "info@rizqmarketing.com",
+          "contactType": "business inquiries",
+          "url": "https://rizqmarketing.com/contact"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://rizqmarketing.com/services/meta-social-advertising#webpage",
+        "url": "https://rizqmarketing.com/services/meta-social-advertising",
+        "name": "Meta and Social Advertising Services | Rizq Marketing",
+        "description": "Rizq Marketing plans and manages Facebook and Instagram advertising campaigns with audience targeting, creative direction, campaign management, testing, optimization, and bilingual advertising to generate consistent leads.",
+        "isPartOf": {
+          "@id": "https://rizqmarketing.com/#website"
+        },
+        "about": {
+          "@id": "https://rizqmarketing.com/#organization"
+        },
+        "mainEntity": {
+          "@id": "https://rizqmarketing.com/services/meta-social-advertising#service"
+        },
+        "hasPart": {
+          "@id": "https://rizqmarketing.com/services/meta-social-advertising#faq"
+        },
+        "breadcrumb": {
+          "@id": "https://rizqmarketing.com/services/meta-social-advertising#breadcrumb"
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://rizqmarketing.com/services/meta-social-advertising#service",
+        "name": "Meta and Social Advertising Management",
+        "serviceType": "Facebook and Instagram advertising strategy and campaign management",
+        "description": "Rizq Marketing plans, creates, and manages paid advertising campaigns across Facebook and Instagram to help businesses reach relevant audiences and generate consistent leads. The service includes audience strategy, creative direction, campaign management, performance testing, ongoing optimization, and reporting. Campaigns can target both English-speaking and Spanish-speaking audiences.",
+        "provider": {
+          "@id": "https://rizqmarketing.com/#organization"
+        },
+        "url": "https://rizqmarketing.com/services/meta-social-advertising",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Meta and Social Advertising Services",
+          "itemListElement": [
+            {
+              "@type": "OfferCatalog",
+              "name": "Audience Strategy",
+              "itemListElement": [
+                {
+                  "@type": "Service",
+                  "name": "Social Advertising Audience Strategy",
+                  "serviceType": "Advertising audience targeting",
+                  "description": "Audience planning and targeting based on a business's ideal customers and campaign goals."
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Creative Direction",
+              "itemListElement": [
+                {
+                  "@type": "Service",
+                  "name": "Social Advertising Creative Direction",
+                  "serviceType": "Advertising creative planning",
+                  "description": "Creative direction for Facebook and Instagram advertisements designed to attract attention and encourage customer action."
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Campaign Management",
+              "itemListElement": [
+                {
+                  "@type": "Service",
+                  "name": "Facebook and Instagram Campaign Management",
+                  "serviceType": "Paid social media campaign management",
+                  "description": "Planning, launching, and managing advertising campaigns across Facebook and Instagram."
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Testing and Optimization",
+              "itemListElement": [
+                {
+                  "@type": "Service",
+                  "name": "Social Advertising Testing and Optimization",
+                  "serviceType": "Paid social campaign optimization",
+                  "description": "Ongoing campaign testing, performance evaluation, and adjustments intended to improve lead generation and advertising efficiency."
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Bilingual Advertising",
+              "itemListElement": [
+                {
+                  "@type": "Service",
+                  "name": "English and Spanish Social Advertising Campaigns",
+                  "serviceType": "Bilingual social media advertising",
+                  "description": "Facebook and Instagram advertising campaigns developed for English-speaking and Spanish-speaking audiences."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://rizqmarketing.com/services/meta-social-advertising#faq",
+        "url": "https://rizqmarketing.com/services/meta-social-advertising",
+        "name": "Meta and Social Advertising Frequently Asked Questions",
+        "isPartOf": {
+          "@id": "https://rizqmarketing.com/services/meta-social-advertising#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which platforms do you advertise on?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We plan and run advertising across Facebook and Instagram."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you run bilingual campaigns?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We build campaigns for both English and Spanish speaking audiences."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I get a quote?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fill out the form on our Contact page and we typically reply within one business day."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://rizqmarketing.com/services/meta-social-advertising#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://rizqmarketing.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://rizqmarketing.com/services"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Meta & Social Advertising",
+            "item": "https://rizqmarketing.com/services/meta-social-advertising"
+          }
+        ]
+      }
+    ]
+  }
+
+  </script>
