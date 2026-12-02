@@ -153,3 +153,186 @@ closing:
 
     Rizq Marketing helps businesses plan, manage, and optimize paid advertising campaigns with a focus on qualified traffic and meaningful conversions. Tell us what you want to achieve, and let's explore how Google Ads can support your growth.
   ctaLabel: Get a quote
+customSchema: >-
+  <script type="application/ld+json">
+
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://rizqmarketing.com/#website",
+        "url": "https://rizqmarketing.com/",
+        "name": "Rizq Marketing",
+        "publisher": {
+          "@id": "https://rizqmarketing.com/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://rizqmarketing.com/#organization",
+        "name": "Rizq Marketing",
+        "url": "https://rizqmarketing.com/",
+        "email": "info@rizqmarketing.com",
+        "description": "Rizq Marketing is a performance marketing agency providing Google Ads management, Meta advertising, SEO, reporting and analytics, and digital marketing consultations.",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "info@rizqmarketing.com",
+          "contactType": "business inquiries",
+          "url": "https://rizqmarketing.com/contact"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://rizqmarketing.com/services/google-ads-management#webpage",
+        "url": "https://rizqmarketing.com/services/google-ads-management",
+        "name": "Google Ads Management for Growing Businesses | Rizq Marketing",
+        "description": "Rizq Marketing provides Google Ads management, including Search campaigns, Display campaigns, keyword research, ongoing optimization, and performance reporting to help businesses attract qualified leads.",
+        "isPartOf": {
+          "@id": "https://rizqmarketing.com/#website"
+        },
+        "about": {
+          "@id": "https://rizqmarketing.com/#organization"
+        },
+        "mainEntity": {
+          "@id": "https://rizqmarketing.com/services/google-ads-management#service"
+        },
+        "hasPart": {
+          "@id": "https://rizqmarketing.com/services/google-ads-management#faq"
+        },
+        "breadcrumb": {
+          "@id": "https://rizqmarketing.com/services/google-ads-management#breadcrumb"
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://rizqmarketing.com/services/google-ads-management#service",
+        "name": "Google Ads Management",
+        "serviceType": "Google Ads campaign planning, setup, management, and optimization",
+        "description": "Rizq Marketing plans, builds, and manages Google Ads campaigns based on how potential customers search. The service includes Search campaigns, Display campaigns, keyword research, ongoing campaign optimization, and performance reporting to help businesses reach qualified buyers, focus advertising spend, and measure campaign results.",
+        "provider": {
+          "@id": "https://rizqmarketing.com/#organization"
+        },
+        "url": "https://rizqmarketing.com/services/google-ads-management",
+        "areaServed": {
+          "@type": "Place",
+          "name": "Businesses served by Rizq Marketing"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Google Ads Management Services",
+          "itemListElement": [
+            {
+              "@type": "OfferCatalog",
+              "name": "Search Campaign Management",
+              "itemListElement": [
+                {
+                  "@type": "Service",
+                  "name": "Google Search Campaigns",
+                  "serviceType": "Google Search advertising",
+                  "description": "Google Ads Search campaigns targeting relevant search terms used by potential customers."
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Display Campaign Management",
+              "itemListElement": [
+                {
+                  "@type": "Service",
+                  "name": "Google Display Campaigns",
+                  "serviceType": "Google Display advertising",
+                  "description": "Visual advertising campaigns designed to keep a business visible to relevant audiences."
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Keyword Research",
+              "itemListElement": [
+                {
+                  "@type": "Service",
+                  "name": "Google Ads Keyword Research",
+                  "serviceType": "Paid search keyword research",
+                  "description": "Research to identify relevant search terms and opportunities for Google Ads campaigns."
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Campaign Optimization",
+              "itemListElement": [
+                {
+                  "@type": "Service",
+                  "name": "Google Ads Campaign Optimization",
+                  "serviceType": "Paid search campaign optimization",
+                  "description": "Ongoing campaign reviews and adjustments focused on improving advertising performance and cost per lead."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://rizqmarketing.com/services/google-ads-management#faq",
+        "url": "https://rizqmarketing.com/services/google-ads-management",
+        "name": "Google Ads Management Frequently Asked Questions",
+        "isPartOf": {
+          "@id": "https://rizqmarketing.com/services/google-ads-management#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How much does Google Ads management cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pricing depends on your business size, goals, and ad spend, so Rizq Marketing does not publish flat rates. Every engagement starts with a consultation and a quote built around your budget."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you run Google Ads campaigns in Spanish?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Rizq Marketing builds campaigns for both English-speaking and Spanish-speaking audiences."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I get started?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Send a request through the Rizq Marketing Contact page. The team typically replies within one business day."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://rizqmarketing.com/services/google-ads-management#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://rizqmarketing.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://rizqmarketing.com/services"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Google Ads Management",
+            "item": "https://rizqmarketing.com/services/google-ads-management"
+          }
+        ]
+      }
+    ]
+  }
+
+  </script>
