@@ -1,3 +1,158 @@
-metaTitle: "Rizq Marketing | Google Ads, SEO & Meta Advertising Agency"
-metaDescription: "Grow with performance marketing built around your business. Rizq Marketing manages Google Ads, Meta advertising, SEO & local visibility to drive qualified leads."
+metaTitle: Rizq Marketing | Google Ads, SEO & Meta Advertising Agency
+metaDescription: Grow with performance marketing built around your business.
+  Rizq Marketing manages Google Ads, Meta advertising, SEO & local visibility to
+  drive qualified leads.
 noindex: false
+customSchema: >-
+  
+  <script type="application/ld+json">
+
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://rizqmarketing.com/#website",
+        "url": "https://rizqmarketing.com/",
+        "name": "Rizq Marketing",
+        "publisher": {
+          "@id": "https://rizqmarketing.com/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://rizqmarketing.com/#organization",
+        "name": "Rizq Marketing",
+        "url": "https://rizqmarketing.com/",
+        "email": "info@rizqmarketing.com",
+        "description": "Rizq Marketing is a performance marketing agency that helps growing businesses reach qualified buyers through Google Ads management, Meta and social advertising, SEO, local search visibility, reporting, analytics, and marketing consultations. The agency also provides bilingual campaign builds and live performance reporting.",
+        "areaServed": {
+          "@type": "Place",
+          "name": "Businesses served remotely"
+        },
+        "knowsAbout": [
+          "Google Ads management",
+          "Meta advertising",
+          "Facebook advertising",
+          "Instagram advertising",
+          "Search engine optimization",
+          "Local SEO",
+          "Digital marketing",
+          "Marketing analytics",
+          "Performance reporting",
+          "Bilingual advertising campaigns"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "info@rizqmarketing.com",
+          "contactType": "sales and customer inquiries",
+          "url": "https://rizqmarketing.com/contact"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://rizqmarketing.com/#webpage",
+        "url": "https://rizqmarketing.com/",
+        "name": "Rizq Marketing | Google Ads, SEO & Meta Advertising Agency",
+        "description": "Rizq Marketing builds and manages Google Ads, Meta advertising, and SEO campaigns for growing businesses, supported by performance reporting, analytics, and marketing consultations.",
+        "isPartOf": {
+          "@id": "https://rizqmarketing.com/#website"
+        },
+        "about": {
+          "@id": "https://rizqmarketing.com/#organization"
+        },
+        "mainEntity": {
+          "@id": "https://rizqmarketing.com/#organization"
+        },
+        "hasPart": [
+          {
+            "@id": "https://rizqmarketing.com/#google-ads"
+          },
+          {
+            "@id": "https://rizqmarketing.com/#meta-advertising"
+          },
+          {
+            "@id": "https://rizqmarketing.com/#seo-local-visibility"
+          },
+          {
+            "@id": "https://rizqmarketing.com/#reporting-analytics"
+          },
+          {
+            "@id": "https://rizqmarketing.com/#marketing-consultations"
+          }
+        ],
+        "breadcrumb": {
+          "@id": "https://rizqmarketing.com/#breadcrumb"
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://rizqmarketing.com/#google-ads",
+        "name": "Google Ads Management",
+        "serviceType": "Google Ads campaign planning, setup, and management",
+        "description": "Rizq Marketing plans, builds, and manages Google Ads Search and Display campaigns designed to attract qualified leads, reach relevant buyers, reduce wasted ad spend, and improve cost per lead.",
+        "provider": {
+          "@id": "https://rizqmarketing.com/#organization"
+        },
+        "url": "https://rizqmarketing.com/services"
+      },
+      {
+        "@type": "Service",
+        "@id": "https://rizqmarketing.com/#meta-advertising",
+        "name": "Meta and Social Advertising",
+        "serviceType": "Facebook and Instagram advertising campaign management",
+        "description": "Rizq Marketing plans and manages paid advertising campaigns across Facebook and Instagram. Campaigns are designed to reach relevant audiences, generate leads, and support English- and Spanish-speaking customers.",
+        "provider": {
+          "@id": "https://rizqmarketing.com/#organization"
+        },
+        "url": "https://rizqmarketing.com/services"
+      },
+      {
+        "@type": "Service",
+        "@id": "https://rizqmarketing.com/#seo-local-visibility",
+        "name": "SEO and Local Search Visibility",
+        "serviceType": "Search engine optimization and local SEO",
+        "description": "Rizq Marketing improves organic search rankings, local search visibility, and business presence in search listings and maps to help potential customers find the right businesses.",
+        "provider": {
+          "@id": "https://rizqmarketing.com/#organization"
+        },
+        "url": "https://rizqmarketing.com/services"
+      },
+      {
+        "@type": "Service",
+        "@id": "https://rizqmarketing.com/#reporting-analytics",
+        "name": "Marketing Reporting and Analytics",
+        "serviceType": "Digital marketing performance reporting and analytics",
+        "description": "Rizq Marketing provides clear performance reporting, campaign updates, budget visibility, and actionable insights to help businesses understand marketing results and make informed decisions.",
+        "provider": {
+          "@id": "https://rizqmarketing.com/#organization"
+        },
+        "url": "https://rizqmarketing.com/services"
+      },
+      {
+        "@type": "Service",
+        "@id": "https://rizqmarketing.com/#marketing-consultations",
+        "name": "Marketing Consultations",
+        "serviceType": "Digital marketing strategy consultation",
+        "description": "Rizq Marketing offers individual marketing consultations to review existing campaigns, identify underperforming areas, evaluate budget allocation, and uncover opportunities for business growth.",
+        "provider": {
+          "@id": "https://rizqmarketing.com/#organization"
+        },
+        "url": "https://rizqmarketing.com/services"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://rizqmarketing.com/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://rizqmarketing.com/"
+          }
+        ]
+      }
+    ]
+  }
+
+  </script>
