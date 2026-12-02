@@ -96,3 +96,132 @@ closing:
     Get clarity on your marketing strategy and discover opportunities to move
     your business forward.
   ctaLabel: Get a quote
+customSchema: >-
+  <script type="application/ld+json">
+
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://rizqmarketing.com/#website",
+        "url": "https://rizqmarketing.com/",
+        "name": "Rizq Marketing",
+        "publisher": {
+          "@id": "https://rizqmarketing.com/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://rizqmarketing.com/#organization",
+        "name": "Rizq Marketing",
+        "url": "https://rizqmarketing.com/",
+        "email": "info@rizqmarketing.com"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://rizqmarketing.com/services/marketing-consultations#webpage",
+        "url": "https://rizqmarketing.com/services/marketing-consultations",
+        "name": "Marketing Consultations | Rizq Marketing",
+        "description": "Get an outside perspective on your marketing. Review your current marketing activities, identify underperforming budget areas, and map out opportunities for improvement.",
+        "isPartOf": {
+          "@id": "https://rizqmarketing.com/#website"
+        },
+        "publisher": {
+          "@id": "https://rizqmarketing.com/#organization"
+        },
+        "breadcrumb": {
+          "@id": "https://rizqmarketing.com/services/marketing-consultations#breadcrumb"
+        },
+        "mainEntity": {
+          "@id": "https://rizqmarketing.com/services/marketing-consultations#service"
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://rizqmarketing.com/services/marketing-consultations#service",
+        "name": "Marketing Consultations",
+        "serviceType": "Marketing Consultation",
+        "url": "https://rizqmarketing.com/services/marketing-consultations",
+        "description": "Marketing consultation sessions that provide an outside perspective on a business's current marketing activities, review marketing budgets, identify underperforming areas, prioritize opportunities, and answer specific marketing questions.",
+        "provider": {
+          "@id": "https://rizqmarketing.com/#organization"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Marketing Consultation Services",
+          "itemListElement": [
+            {
+              "@type": "OfferCatalog",
+              "name": "Marketing Review",
+              "description": "Review of the business's current marketing activities."
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Budget Review",
+              "description": "Review of marketing spending to identify areas that may be underperforming."
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Opportunity Mapping",
+              "description": "Identification and prioritization of potential marketing opportunities."
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Marketing Questions and Answers",
+              "description": "Time to address specific questions about the business's marketing."
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://rizqmarketing.com/services/marketing-consultations#faq",
+        "url": "https://rizqmarketing.com/services/marketing-consultations",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What happens during a marketing consultation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We review your current marketing, identify where your budget is underperforming, and map out the biggest opportunities, with direct answers to your specific questions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I book one?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the form on our Contact page and we typically reply within one business day."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://rizqmarketing.com/services/marketing-consultations#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://rizqmarketing.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://rizqmarketing.com/services"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Marketing Consultations",
+            "item": "https://rizqmarketing.com/services/marketing-consultations"
+          }
+        ]
+      }
+    ]
+  }
+
+  </script>
