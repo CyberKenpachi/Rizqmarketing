@@ -1,66 +1,293 @@
+title: SEO & local visibility
 slug: seo-local-visibility
-title: "SEO & local visibility"
 order: 3
-icon: "◐"
-serviceType: "Search engine optimization"
-cardSummary: "Stronger search rankings and local visibility, so more of the right customers find you first."
-summary: "We improve how your business shows up in search results and local listings, so more of the right customers find you first."
+icon: ◐
+serviceType: Search engine optimization
+cardSummary: Stronger search rankings and local visibility, so more of the right
+  customers find you first.
+summary: We improve how your business shows up in search results and local
+  listings, so more of the right customers find you first.
 outcomes:
-  - "Stronger rankings for the terms your customers search"
-  - "Improved visibility in local search results and maps"
-  - "A stronger, more consistent online presence overall"
-quoteLabel: "Get a quote for SEO"
-metaTitle: "SEO, Local SEO & GEO Services | Rizq Marketing"
-metaDescription: "Improve your Google rankings, local search presence, and AI visibility with SEO and GEO services from Rizq Marketing."
+  - Stronger rankings for the terms your customers search
+  - Improved visibility in local search results and maps
+  - A stronger, more consistent online presence overall
+quoteLabel: Get a quote for SEO
+metaTitle: SEO, Local SEO & GEO Services | Rizq Marketing
+metaDescription: Improve your Google rankings, local search presence, and AI
+  visibility with SEO and GEO services from Rizq Marketing.
 noindex: false
 hero:
-  eyebrow: "SEO & local visibility"
-  headline: "Be the Business Customers Find First."
-  subhead: "Get discovered across Google Search, Google Maps, and AI-powered search platforms. Rizq Marketing combines SEO, local optimization, and GEO strategies to help your business improve online visibility and reach potential customers."
-  image: "/images/uploads/placeholder.svg"
-  imageAlt: "Illustration representing search visibility"
-  ctaLabel: "Get a Quote"
+  eyebrow: SEO & local visibility
+  headline: Be the Business Customers Find First.
+  subhead: Get discovered across Google Search, Google Maps, and AI-powered search
+    platforms. Rizq Marketing combines SEO, local optimization, and GEO
+    strategies to help your business improve online visibility and reach
+    potential customers.
+  image: /images/uploads/placeholder.svg
+  imageAlt: Illustration representing search visibility
+  ctaLabel: Get a Quote
 why:
-  heading: "Why SEO and Local Visibility?"
-  paragraph: "Customers use search engines and AI tools to find businesses, compare services, and make decisions. Build a stronger online presence where your potential customers are searching."
-  image: "/images/uploads/placeholder.svg"
-  imageAlt: "Illustration representing local search"
+  heading: Why SEO and Local Visibility?
+  paragraph: Customers use search engines and AI tools to find businesses, compare
+    services, and make decisions. Build a stronger online presence where your
+    potential customers are searching.
+  image: /images/uploads/placeholder.svg
+  imageAlt: Illustration representing local search
   benefits:
-    - { icon: "◐", label: "Stronger Search Rankings – Improve visibility for relevant keywords and services." }
-    - { icon: "◎", label: "Local and Maps Visibility – Help nearby customers discover your business." }
-    - { icon: "◆", label: "AI Search Visibility – Strengthen your content and online presence for AI-powered search experiences." }
+    - icon: ◐
+      label: Stronger Search Rankings – Improve visibility for relevant keywords and
+        services.
+    - icon: ◎
+      label: Local and Maps Visibility – Help nearby customers discover your business.
+    - icon: ◆
+      label: AI Search Visibility – Strengthen your content and online presence for
+        AI-powered search experiences.
 breakdown:
-  heading: "What SEO Includes"
-  subhead: "We improve the signals that help search engines and AI-powered platforms understand and discover your business."
+  heading: What SEO Includes
+  subhead: We improve the signals that help search engines and AI-powered
+    platforms understand and discover your business.
   cards:
-    - { icon: "◐", title: "Keyword Strategy", text: "Target relevant search terms, local intent, and customer questions." }
-    - { icon: "◎", title: "Local SEO", text: "Optimize your Google Business Profile, local listings, and location signals." }
-    - { icon: "◈", title: "On-Page Optimization", text: "Improve website content, metadata, internal links, and structured data." }
-    - { icon: "◆", title: "GEO and AI Visibility", text: "Optimize content, entity information, and topical relevance to improve your chances of appearing in AI-generated search answers." }
+    - icon: ◐
+      title: Keyword Strategy
+      text: Target relevant search terms, local intent, and customer questions.
+    - icon: ◎
+      title: Local SEO
+      text: Optimize your Google Business Profile, local listings, and location
+        signals.
+    - icon: ◈
+      title: On-Page Optimization
+      text: Improve website content, metadata, internal links, and structured data.
+    - icon: ◆
+      title: GEO and AI Visibility
+      text: Optimize content, entity information, and topical relevance to improve
+        your chances of appearing in AI-generated search answers.
 results:
-  heading: "Visibility That Compounds"
-  paragraph: "Build a stronger digital presence through consistent SEO and GEO improvements. We monitor search performance, local visibility, and relevant traffic to identify opportunities for continued growth."
-  image: "/images/uploads/placeholder.svg"
-  imageAlt: "Illustration representing growth in search visibility"
-  ctaLabel: "Get a Quote"
+  heading: Visibility That Compounds
+  paragraph: Build a stronger digital presence through consistent SEO and GEO
+    improvements. We monitor search performance, local visibility, and relevant
+    traffic to identify opportunities for continued growth.
+  image: /images/uploads/placeholder.svg
+  imageAlt: Illustration representing growth in search visibility
+  ctaLabel: Get a Quote
 process:
-  heading: "How It Works"
+  heading: How It Works
   subhead: ""
   steps:
-    - { title: "Audit", text: "Review your website, search rankings, local presence, and AI visibility opportunities." }
-    - { title: "Implement", text: "Apply targeted SEO, local optimization, and GEO improvements." }
-    - { title: "Grow", text: "Track performance, strengthen your online presence, and refine your strategy." }
-faqHeading: "Common Questions About SEO"
+    - title: Audit
+      text: Review your website, search rankings, local presence, and AI visibility
+        opportunities.
+    - title: Implement
+      text: Apply targeted SEO, local optimization, and GEO improvements.
+    - title: Grow
+      text: Track performance, strengthen your online presence, and refine your
+        strategy.
+faqHeading: Common Questions About SEO
 faq:
-  - question: "How long does SEO take to show results?"
-    answer: "SEO timelines vary depending on competition, website condition, and strategy. Many businesses begin seeing measurable progress within 3 to 6 months."
-  - question: "Do you handle local SEO and Google Maps optimization?"
-    answer: "Yes. We optimize your website and Google Business Profile to help your business appear in relevant local searches and map results."
-  - question: "What is GEO or Generative Engine Optimization?"
-    answer: "GEO focuses on improving how your business and content can be understood, referenced, and surfaced by AI-powered search experiences."
-  - question: "How do I get a quote?"
-    answer: "Use the form on our [Contact page](/contact), and our team typically responds within one business day."
+  - question: How long does SEO take to show results?
+    answer: SEO timelines vary depending on competition, website condition, and
+      strategy. Many businesses begin seeing measurable progress within 3 to 6
+      months.
+  - question: Do you handle local SEO and Google Maps optimization?
+    answer: Yes. We optimize your website and Google Business Profile to help your
+      business appear in relevant local searches and map results.
+  - question: What is GEO or Generative Engine Optimization?
+    answer: GEO focuses on improving how your business and content can be
+      understood, referenced, and surfaced by AI-powered search experiences.
+  - question: How do I get a quote?
+    answer: Use the form on our [Contact page](/contact), and our team typically
+      responds within one business day.
 closing:
-  heading: "Ready to Improve Your Search and AI Visibility?"
-  text: "Help more customers discover your business through SEO, local search, and AI-powered search experiences."
-  ctaLabel: "Get a Quote"
+  heading: Ready to Improve Your Search and AI Visibility?
+  text: Help more customers discover your business through SEO, local search, and
+    AI-powered search experiences.
+  ctaLabel: Get a Quote
+customSchema: >-
+  <script type="application/ld+json">
+
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://rizqmarketing.com/#website",
+        "url": "https://rizqmarketing.com/",
+        "name": "Rizq Marketing",
+        "publisher": {
+          "@id": "https://rizqmarketing.com/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://rizqmarketing.com/#organization",
+        "name": "Rizq Marketing",
+        "url": "https://rizqmarketing.com/",
+        "email": "info@rizqmarketing.com",
+        "description": "Rizq Marketing is a performance marketing agency providing Google Ads management, Meta advertising, search engine optimization, local search visibility, reporting and analytics, and marketing consultations.",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "info@rizqmarketing.com",
+          "contactType": "business inquiries",
+          "url": "https://rizqmarketing.com/contact"
+        },
+        "knowsAbout": [
+          "Search engine optimization",
+          "Local SEO",
+          "Keyword research",
+          "Local business listings",
+          "Google Maps visibility",
+          "On-page SEO",
+          "Organic search rankings",
+          "SEO performance tracking",
+          "Marketing analytics"
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://rizqmarketing.com/services/seo-local-visibility#webpage",
+        "url": "https://rizqmarketing.com/services/seo-local-visibility",
+        "name": "SEO and Local Visibility Services | Rizq Marketing",
+        "description": "Rizq Marketing provides SEO and local visibility services to help businesses improve organic search rankings, appear in local search results and maps, optimize website content, and track search performance.",
+        "isPartOf": {
+          "@id": "https://rizqmarketing.com/#website"
+        },
+        "about": {
+          "@id": "https://rizqmarketing.com/#organization"
+        },
+        "mainEntity": {
+          "@id": "https://rizqmarketing.com/services/seo-local-visibility#service"
+        },
+        "hasPart": {
+          "@id": "https://rizqmarketing.com/services/seo-local-visibility#faq"
+        },
+        "breadcrumb": {
+          "@id": "https://rizqmarketing.com/services/seo-local-visibility#breadcrumb"
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://rizqmarketing.com/services/seo-local-visibility#service",
+        "name": "SEO and Local Visibility Services",
+        "serviceType": "Search engine optimization and local SEO",
+        "description": "Rizq Marketing provides search engine optimization and local visibility services designed to help businesses improve organic search rankings, strengthen their presence in local search results and maps, and reach customers searching for their products and services. The service includes keyword strategy, local listing optimization, on-page improvements, and ongoing performance tracking and reporting.",
+        "provider": {
+          "@id": "https://rizqmarketing.com/#organization"
+        },
+        "url": "https://rizqmarketing.com/services/seo-local-visibility",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "SEO and Local Visibility Services",
+          "itemListElement": [
+            {
+              "@type": "OfferCatalog",
+              "name": "Keyword Strategy",
+              "itemListElement": [
+                {
+                  "@type": "Service",
+                  "name": "SEO Keyword Strategy",
+                  "serviceType": "SEO keyword research and strategy",
+                  "description": "Keyword research and planning focused on the search terms potential customers use to find relevant products and services."
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Local Listings",
+              "itemListElement": [
+                {
+                  "@type": "Service",
+                  "name": "Local Listing Optimization",
+                  "serviceType": "Local SEO and business listing optimization",
+                  "description": "Improving the accuracy and consistency of business listings to strengthen local search presence and visibility in map results."
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "On-Page Optimization",
+              "itemListElement": [
+                {
+                  "@type": "Service",
+                  "name": "On-Page SEO Optimization",
+                  "serviceType": "Website and content optimization",
+                  "description": "Website page and content improvements designed to help search engines understand a business's services and improve organic search visibility."
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Tracking and Reporting",
+              "itemListElement": [
+                {
+                  "@type": "Service",
+                  "name": "SEO Tracking and Reporting",
+                  "serviceType": "SEO performance monitoring and reporting",
+                  "description": "Tracking search rankings and local visibility and providing regular performance updates to help businesses understand SEO progress."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://rizqmarketing.com/services/seo-local-visibility#faq",
+        "url": "https://rizqmarketing.com/services/seo-local-visibility",
+        "name": "SEO and Local Visibility Frequently Asked Questions",
+        "isPartOf": {
+          "@id": "https://rizqmarketing.com/services/seo-local-visibility#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How long does SEO take to show results?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most businesses start seeing measurable movement in rankings and local visibility within 3 to 6 months, with stronger gains building over time as authority and content grow."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you handle local SEO?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We improve visibility in local search results and maps."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I get a quote?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the form on our Contact page and we typically reply within one business day."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://rizqmarketing.com/services/seo-local-visibility#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://rizqmarketing.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://rizqmarketing.com/services"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "SEO & Local Visibility",
+            "item": "https://rizqmarketing.com/services/seo-local-visibility"
+          }
+        ]
+      }
+    ]
+  }
+
+  </script>
