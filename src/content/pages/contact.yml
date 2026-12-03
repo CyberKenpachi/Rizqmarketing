@@ -1,3 +1,141 @@
-metaTitle: "Contact Rizq Marketing | Get a Custom Marketing Quote"
-metaDescription: "Ready to grow? Contact Rizq Marketing for a custom marketing plan built around your goals, budget and business. Get your personalized quote today."
+metaTitle: Contact Rizq Marketing | Get a Custom Marketing Quote
+metaDescription: Ready to grow? Contact Rizq Marketing for a custom marketing
+  plan built around your goals, budget and business. Get your personalized quote
+  today.
 noindex: false
+customSchema: >-
+  <script type="application/ld+json">
+
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://rizqmarketing.com/#website",
+        "url": "https://rizqmarketing.com/",
+        "name": "Rizq Marketing",
+        "publisher": {
+          "@id": "https://rizqmarketing.com/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://rizqmarketing.com/#organization",
+        "name": "Rizq Marketing",
+        "url": "https://rizqmarketing.com/",
+        "email": "info@rizqmarketing.com",
+        "description": "Rizq Marketing is a performance marketing agency helping growing businesses through Google Ads management, Meta and social advertising, SEO, reporting and analytics, and marketing consultations.",
+        "contactPoint": {
+          "@id": "https://rizqmarketing.com/contact#contact-point"
+        },
+        "knowsAbout": [
+          "Google Ads management",
+          "Meta advertising",
+          "Facebook advertising",
+          "Instagram advertising",
+          "Search engine optimization",
+          "Local SEO",
+          "Marketing reporting",
+          "Marketing analytics",
+          "Digital marketing strategy"
+        ]
+      },
+      {
+        "@type": "ContactPoint",
+        "@id": "https://rizqmarketing.com/contact#contact-point",
+        "contactType": "business inquiries and quote requests",
+        "email": "info@rizqmarketing.com",
+        "url": "https://rizqmarketing.com/contact",
+        "availableLanguage": [
+          "English",
+          "Spanish"
+        ],
+        "description": "Contact Rizq Marketing to request a customized digital marketing plan or quote. The team typically responds within one business day."
+      },
+      {
+        "@type": "ContactPage",
+        "@id": "https://rizqmarketing.com/contact#webpage",
+        "url": "https://rizqmarketing.com/contact",
+        "name": "Contact Rizq Marketing | Get a Custom Marketing Quote",
+        "description": "Contact Rizq Marketing to discuss your business goals, request a customized marketing plan, and receive a quote for Google Ads, Meta advertising, SEO, reporting and analytics, or marketing consultations.",
+        "isPartOf": {
+          "@id": "https://rizqmarketing.com/#website"
+        },
+        "about": {
+          "@id": "https://rizqmarketing.com/#organization"
+        },
+        "mainEntity": {
+          "@id": "https://rizqmarketing.com/contact#contact-point"
+        },
+        "breadcrumb": {
+          "@id": "https://rizqmarketing.com/contact#breadcrumb"
+        },
+        "potentialAction": {
+          "@type": "CommunicateAction",
+          "name": "Request a Custom Marketing Quote",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://rizqmarketing.com/contact",
+            "actionPlatform": [
+              "https://schema.org/DesktopWebPlatform",
+              "https://schema.org/MobileWebPlatform"
+            ]
+          },
+          "description": "Submit the contact form to tell Rizq Marketing about your business and marketing goals."
+        },
+        "mainEntityOfPage": "https://rizqmarketing.com/contact"
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://rizqmarketing.com/contact#service-interests",
+        "name": "Marketing Services Available for Quote Requests",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Google Ads"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Meta and Social Advertising"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "SEO"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Reporting and Analytics"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Marketing Consultation"
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://rizqmarketing.com/contact#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://rizqmarketing.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contact",
+            "item": "https://rizqmarketing.com/contact"
+          }
+        ]
+      }
+    ]
+  }
+
+  </script>
