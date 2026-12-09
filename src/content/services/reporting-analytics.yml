@@ -15,6 +15,7 @@ quoteLabel: Get a quote for reporting
 metaTitle: Marketing Reporting & Analytics Services | Rizq Marketing
 metaDescription: Make smarter marketing decisions with clear reporting and
   analytics. Track campaign performance, ad spend, leads, and marketing results.
+ogImage: /images/uploads/modern-analytics-workspace-1.png
 noindex: false
 hero:
   eyebrow: Reporting & analytics
@@ -22,14 +23,14 @@ hero:
   subhead: Understand where your marketing budget goes and what it delivers. Rizq
     Marketing provides clear performance reporting and analytics to help
     businesses measure results and make informed marketing decisions.
-  image: /images/uploads/placeholder.svg
+  image: /images/uploads/marketing-analytics-dashboard-at-work-2.png
   imageAlt: Illustration representing analytics
   ctaLabel: Get a Quote
 why:
   heading: Why Reporting and Analytics?
   paragraph: Marketing data should help you make better decisions, not leave you
     guessing. We turn campaign performance into clear insights you can use.
-  image: /images/uploads/placeholder.svg
+  image: /images/uploads/modern-marketing-analytics-workspace-3.png
   imageAlt: Illustration representing clear reporting
   benefits:
     - icon: ◆
@@ -63,7 +64,7 @@ results:
   paragraph: Know what is working, what needs attention, and where to focus next.
     Our reporting helps you evaluate performance and make better use of your
     marketing budget.
-  image: /images/uploads/placeholder.svg
+  image: /images/uploads/modern-social-analytics-dashboard-3.png
   imageAlt: Illustration representing data-backed decisions
   ctaLabel: Get a Quote
 process:
